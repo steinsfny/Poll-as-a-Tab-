@@ -1,0 +1,1006 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Top Ad Banner */
+.top-ad-banner {
+    background: #fff;
+    border-bottom: 1px solid #e1e8ed;
+    position: relative;
+    overflow: hidden;
+}
+
+.ad-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 20px;
+}
+
+.ad-item {
+    position: relative;
+    flex: 1;
+    max-width: 200px;
+}
+
+.ad-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.discount {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #ff4757;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.brand-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    padding: 0 20px;
+}
+
+.sun-icon {
+    font-size: 24px;
+}
+
+.brand-logo span {
+    font-weight: 600;
+    color: #333;
+}
+
+.ad-controls {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    display: flex;
+    gap: 10px;
+    color: #666;
+}
+
+.ad-indicator {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    color: #28a745;
+    font-size: 14px;
+}
+
+/* Header */
+.header {
+    background: #000;
+    color: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.logo-main {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.logo-sub {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.logo-underline {
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: #ff4757;
+    border-radius: 2px;
+}
+
+.main-nav {
+    flex: 1;
+    margin: 0 40px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    justify-content: center;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #ff4757;
+}
+
+.dropdown i {
+    font-size: 10px;
+    margin-left: 5px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-bar {
+    position: relative;
+}
+
+.search-bar input {
+    padding: 8px 35px 8px 12px;
+    border: 1px solid #333;
+    border-radius: 4px;
+    background: #1a1a1a;
+    color: white;
+    font-size: 14px;
+    width: 200px;
+}
+
+.search-bar input::placeholder {
+    color: #999;
+}
+
+.search-bar i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #ff4757;
+}
+
+/* Main Content */
+.main-content {
+    padding: 40px 0;
+    background: white;
+}
+
+.content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 40px;
+}
+
+/* Article Styles */
+.article {
+    background: white;
+}
+
+.article-header {
+    margin-bottom: 30px;
+}
+
+.article-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.article-quote {
+    font-size: 18px;
+    color: #666;
+    font-style: italic;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.quote-bar {
+    color: #ff4757;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.article-meta {
+    display: flex;
+    gap: 15px;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.article-image {
+    margin: 30px 0;
+    text-align: center;
+}
+
+.article-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.article-image figcaption {
+    font-size: 12px;
+    color: #666;
+    margin-top: 10px;
+    text-align: left;
+}
+
+.article-content p {
+    margin-bottom: 20px;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #333;
+}
+
+/* Tweet Embeds */
+.tweet-embed {
+    background: #f8f9fa;
+    border: 1px solid #e1e8ed;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 25px 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.tweet-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.tweet-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tweet-user img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.tweet-user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.tweet-name {
+    font-weight: 700;
+    color: #333;
+    font-size: 14px;
+}
+
+.tweet-handle {
+    color: #666;
+    font-size: 14px;
+}
+
+.tweet-header i {
+    color: #666;
+    cursor: pointer;
+}
+
+.tweet-content p {
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+}
+
+.tweet-image {
+    position: relative;
+    margin-top: 15px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tweet-image img {
+    width: 100%;
+    height: auto;
+}
+
+.tweet-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    padding: 20px;
+    color: white;
+}
+
+.breaking-news {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.from-insider {
+    font-size: 12px;
+    color: #ffd700;
+}
+
+/* Article Tags */
+.article-tags {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e9ecef;
+}
+
+.tag {
+    display: inline-block;
+    background: #f8f9fa;
+    color: #666;
+    padding: 6px 12px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 0 8px 8px 0;
+    transition: background-color 0.3s;
+}
+
+.tag:hover {
+    background: #e9ecef;
+    color: #333;
+}
+
+/* Sidebar */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.sidebar-section {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.up-next-header {
+    background: #1e3a8a;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.up-next-header i {
+    color: #fbbf24;
+    cursor: pointer;
+}
+
+.video-player {
+    padding: 20px;
+    background: #000;
+}
+
+.video-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.video-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+}
+
+.video-panel img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.video-panel span {
+    color: white;
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+.video-controls {
+    margin-bottom: 15px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 4px;
+    background: #333;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 30%;
+    height: 100%;
+    background: #fbbf24;
+}
+
+.video-branding {
+    text-align: center;
+}
+
+.video-branding span {
+    color: #666;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.popular-posts h3 {
+    background: #000;
+    color: white;
+    padding: 15px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.post-item {
+    position: relative;
+    margin-bottom: 1px;
+}
+
+.post-item:last-child {
+    margin-bottom: 0;
+}
+
+.post-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.post-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    padding: 15px;
+    color: white;
+}
+
+.post-overlay span {
+    font-size: 12px;
+    line-height: 1.4;
+    display: block;
+}
+
+/* Comments Section */
+.comments-section {
+    background: white;
+    padding: 40px 0;
+    border-top: 1px solid #e9ecef;
+}
+
+/* Tab Navigation */
+.tab-navigation {
+    display: flex;
+    gap: 0;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #e1e8ed;
+}
+
+.tab-button {
+    background: none;
+    border: none;
+    padding: 15px 25px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #666;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.tab-button:hover {
+    color: #333;
+    background: #f8f9fa;
+}
+
+.tab-button.active {
+    color: #1da1f2;
+    border-bottom-color: #1da1f2;
+    background: #f8f9fa;
+}
+
+.tab-button i {
+    font-size: 16px;
+}
+
+/* Tab Content */
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Comments Tab Styles */
+.comments-header {
+    margin-bottom: 20px;
+}
+
+.comments-header span {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+.comment-input {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.comment-avatar img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.comment-form {
+    flex: 1;
+}
+
+.comment-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e1e8ed;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    resize: vertical;
+    margin-bottom: 10px;
+    min-height: 80px;
+}
+
+.comment-form textarea:focus {
+    outline: none;
+    border-color: #1da1f2;
+}
+
+.comment-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.comment-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #666;
+    font-size: 14px;
+}
+
+.comment-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #666;
+    font-size: 14px;
+}
+
+.no-comments {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #666;
+    font-size: 14px;
+}
+
+.sort-options {
+    display: flex;
+    gap: 15px;
+}
+
+.sort-options a {
+    color: #666;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.sort-options a.active {
+    color: #1da1f2;
+    text-decoration: underline;
+}
+
+/* Polls Tab Styles */
+.polls-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.poll-container {
+    max-width: none;
+}
+
+.poll-card {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border: 1px solid #e1e8ed;
+    height: 100%;
+}
+
+.poll-ad-placeholder {
+    position: sticky;
+    top: 20px;
+    height: 100%;
+}
+
+.poll-ad-placeholder .ad-content {
+    background: #f8f9fa;
+    border: 2px dashed #dee2e6;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    height: 100%;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.ad-label {
+    font-size: 12px;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.ad-space {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.ad-space i {
+    font-size: 32px;
+    color: #adb5bd;
+}
+
+.ad-space span {
+    font-size: 14px;
+    color: #6c757d;
+    font-weight: 500;
+}
+
+.ad-space p {
+    font-size: 12px;
+    color: #adb5bd;
+    margin: 0;
+}
+
+.poll-question h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.poll-instruction {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.poll-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.poll-option {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 12px 16px;
+    border: 1px solid #e1e8ed;
+    border-radius: 8px;
+    background: #f8f9fa;
+    transition: all 0.2s ease;
+}
+
+.poll-option:hover {
+    background: #e9ecef;
+    border-color: #1da1f2;
+}
+
+.poll-option input[type="radio"] {
+    margin-right: 12px;
+    width: 16px;
+    height: 16px;
+    accent-color: #1da1f2;
+}
+
+.option-text {
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+}
+
+.poll-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    color: #666;
+    font-size: 12px;
+}
+
+.poll-submit-btn {
+    width: 100%;
+    background: #6c757d;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin-bottom: 20px;
+}
+
+.poll-submit-btn:hover {
+    background: #5a6268;
+}
+
+.poll-footer {
+    text-align: center;
+    font-size: 12px;
+}
+
+.powered-by {
+    color: #666;
+    margin-right: 4px;
+}
+
+.disqus-brand {
+    color: #1da1f2;
+    font-weight: 600;
+}
+
+/* Bottom Banner */
+.bottom-banner {
+    background: #ff4757;
+    color: white;
+    padding: 15px 0;
+    position: sticky;
+    bottom: 0;
+    z-index: 999;
+}
+
+.banner-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.banner-content span {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.banner-food img {
+    width: 100px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.order-btn {
+    background: #ff4757;
+    color: white;
+    border: 2px solid white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.order-btn:hover {
+    background: white;
+    color: #ff4757;
+}
+
+/* Footer */
+.footer {
+    background: #fbbf24;
+    padding: 15px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-url span {
+    font-size: 12px;
+    color: #333;
+}
+
+.footer-controls {
+    display: flex;
+    gap: 15px;
+    color: #333;
+}
+
+.footer-controls i {
+    cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .nav-menu {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    
+    .content-wrapper {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .article-title {
+        font-size: 24px;
+    }
+    
+    .ad-content {
+        flex-direction: column;
+    }
+    
+    .ad-item {
+        max-width: none;
+    }
+    
+    .banner-content {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .polls-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .poll-container {
+        max-width: none;
+    }
+    
+    .poll-ad-placeholder {
+        position: static;
+        order: -1;
+    }
+    
+    .poll-ad-placeholder .ad-content {
+        min-height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .article-title {
+        font-size: 20px;
+    }
+    
+    .nav-menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .header-actions {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .search-bar input {
+        width: 100%;
+    }
+}
